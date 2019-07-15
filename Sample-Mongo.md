@@ -22,7 +22,7 @@ Users:   {
                     athleisure: true,
                     wet: false,
                     color: white
-                }
+                },
                 2: {
                     id: 2,
                     hot: false,
@@ -30,7 +30,7 @@ Users:   {
                     athleisure: false,
                     wet: true,
                     color: black
-                }
+                },
                 3: {
                     id: 3,
                     hot: true,
@@ -48,7 +48,7 @@ Users:   {
                     athleisure: true,
                     wet: true,
                     color: yellow
-                }
+                },
                 2: {
                     id: 2,
                     hot: false,
@@ -56,7 +56,7 @@ Users:   {
                     athleisure: false,
                     wet: false,
                     color: blue
-                }
+                },
                 3: {
                     id: 3,
                     hot: true,
